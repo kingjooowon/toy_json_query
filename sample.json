@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "profile": {
+        "name": "Alice",
+        "age": 25
+      }
+    },
+    {
+      "id": 2,
+      "profile": {
+        "name": "Bob",
+        "age": 30
+      }
+    }
+  ],
+  "meta": {
+    "total": 2,
+    "page": 1
+  }
+}
